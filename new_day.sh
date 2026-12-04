@@ -2,7 +2,7 @@
 
 # Usage: ./new_day.sh <day_number>
 
-YEAR=2025
+YEAR=2026
 DAY=$1
 
 # Load .env file if it exists
